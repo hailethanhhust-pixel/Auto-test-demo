@@ -1,0 +1,18 @@
+default:
+  require:
+    - src/support/world.ts
+    - src/hooks/hooks.ts
+    - src/steps/**/*.ts
+  requireModule:
+    - ts-node/register
+    - dotenv/config
+  format:
+    - progress
+    - allure-cucumberjs/reporter
+    - html:reports/cucumber-report.html
+    - json:reports/cucumber-report.json
+    - summary
+  formatOptions:
+    snippetInterface: async-await
+  paths:
+    - src/features/**/*.feature

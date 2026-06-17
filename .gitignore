@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Test reports and generated artifacts
+allure-results/
+allure-report/
+reports/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# OS files
+.DS_Store
+
+# IDE/editor settings
+.vscode/
+.idea/
